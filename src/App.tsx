@@ -17,6 +17,7 @@ function App() {
           <Route path="/ventas" element={<ListingsPage mode="ventas" />} />
           <Route path="/alquileres" element={<ListingsPage mode="alquileres" />} />
           <Route path="/emprendimientos" element={<ListingsPage mode="emprendimientos" />} />
+          <Route path="/construccion" element={<ListingsPage mode="construccion" />} />
         </Routes>
       </div>
       <Footer />

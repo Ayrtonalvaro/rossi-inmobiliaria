@@ -2,11 +2,11 @@ import React from "react";
 
 type Listing = {
   id: number;
-  mode: "ventas" | "alquileres";
+  mode: "ventas" | "alquileres" | "emprendimientos" | "construccion";
   title: string;
   address: string;
   location: string;
-  priceUsd?: number;
+  priceUsd: number;
   priceArs?: number;
   expenses?: number;
   m2tot: number;
@@ -16,7 +16,7 @@ type Listing = {
   garage?: number;
   tags?: string[];
   img: string;
-  tipo: "departamento" | "casa" | "ph" | "local";
+  tipo: "local" | "departamento" | "casa" | "ph" | "emprendimiento";
 };
 
 export const ListingCard: React.FC<{ item: Listing }> = ({ item }) => {
