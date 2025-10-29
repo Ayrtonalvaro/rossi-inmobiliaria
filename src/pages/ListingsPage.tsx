@@ -183,7 +183,7 @@ const MOCK: Listing[] = [
   },
 ];
 
-const ListingsPage: React.FC<{ mode: "ventas" | "alquileres" | "emprendimientos" | "construccion" }> = ({ mode }) => {
+const ListingsPage: React.FC<{ mode: "ventas" | "alquileres" | "emprendimientos" }> = ({ mode }) => {
   const [q, setQ] = useState("");
   const [tipo, setTipo] = useState("");
   const [ambientes, setAmbientes] = useState("");
